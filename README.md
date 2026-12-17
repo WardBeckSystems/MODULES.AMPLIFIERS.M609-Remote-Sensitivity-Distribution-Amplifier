@@ -13,6 +13,8 @@ Ward-Beck Systems M609, 1983|16. Wiki page: [M609 on WBSps.ca](https://wardbecks
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1983 - M609 - P005 - 1-2.jpg](MANUALS/1983%20-%20M609%20-%20P005%20-%201-2.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
